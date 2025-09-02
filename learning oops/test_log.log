@@ -1,0 +1,37 @@
+2025-08-30 10:07:23,370 - INFO - \U0001f680 Starting the Selenium login script...
+2025-08-30 10:07:23,373 - INFO - Setting up Chrome driver...
+2025-08-30 10:08:12,739 - INFO - Chrome driver setup complete.
+2025-08-30 10:08:12,740 - INFO - Navigating to URL: http://127.0.0.1:5500/index.html
+2025-08-30 10:08:13,166 - INFO - Waiting for username field...
+2025-08-30 10:08:23,429 - ERROR - \u274c An error occurred during script execution.
+Traceback (most recent call last):
+  File "C:\Users\Boys\Desktop\learning oops\se1.py", line 36, in <module>
+    username_field = wait.until(EC.presence_of_element_located((By.NAME, "username")))
+  File "C:\Users\Boys\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6330d3d85+79397]
+	GetHandleVerifier [0x0x7ff6330d3de0+79488]
+	(No symbol) [0x0x7ff632e7c0fa]
+	(No symbol) [0x0x7ff632ed2fd6]
+	(No symbol) [0x0x7ff632ed328c]
+	(No symbol) [0x0x7ff632f26537]
+	(No symbol) [0x0x7ff632efb1df]
+	(No symbol) [0x0x7ff632f23344]
+	(No symbol) [0x0x7ff632efaf73]
+	(No symbol) [0x0x7ff632ec41b1]
+	(No symbol) [0x0x7ff632ec4f43]
+	GetHandleVerifier [0x0x7ff63339e1ed+3005069]
+	GetHandleVerifier [0x0x7ff63339831d+2980797]
+	GetHandleVerifier [0x0x7ff6333b7e0d+3110573]
+	GetHandleVerifier [0x0x7ff6330ed6de+184190]
+	GetHandleVerifier [0x0x7ff6330f516f+215567]
+	GetHandleVerifier [0x0x7ff6330dc974+115220]
+	GetHandleVerifier [0x0x7ff6330dcb29+115657]
+	GetHandleVerifier [0x0x7ff6330c3268+11016]
+	BaseThreadInitThunk [0x0x7ffe181ce8d7+23]
+	RtlUserThreadStart [0x0x7ffe196fc34c+44]
+
+2025-08-30 10:08:23,438 - INFO - Closing browser.
+2025-08-30 10:08:25,833 - INFO - Script finished.

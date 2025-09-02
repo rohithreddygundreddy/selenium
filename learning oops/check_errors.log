@@ -1,0 +1,49 @@
+2025-09-02 11:11:24,682 - INFO - started testing
+2025-09-02 11:11:24,683 - INFO - ====== WebDriver manager ======
+2025-09-02 11:11:29,041 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-02 11:11:30,305 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-02 11:11:31,545 - INFO - Driver [C:\Users\Boys\.wdm\drivers\chromedriver\win64\139.0.7258.154\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-02 11:11:33,749 - INFO - page title: Customer Management App
+2025-09-02 11:11:33,777 - INFO - found username field
+2025-09-02 11:11:33,899 - INFO - username provided successfully
+2025-09-02 11:11:33,948 - INFO - found password field
+2025-09-02 11:11:34,140 - INFO - password provided successfully
+2025-09-02 11:11:35,177 - INFO - found login button
+2025-09-02 11:11:35,253 - INFO - clicked login button
+2025-09-02 11:11:35,309 - WARNING - Login failed: 
+2025-09-02 11:11:35,421 - INFO - Switched to Register tab.
+2025-09-02 11:11:35,422 - INFO - Registering a new user
+2025-09-02 11:11:35,444 - INFO - found register username field
+2025-09-02 11:11:35,559 - INFO - found register email field
+2025-09-02 11:11:35,683 - INFO - email provided successfully
+2025-09-02 11:11:35,698 - INFO - found register password field
+2025-09-02 11:11:35,786 - INFO - password provided successfully
+2025-09-02 11:11:36,799 - INFO - found register button
+2025-09-02 11:11:36,901 - INFO - clicked register button
+2025-09-02 11:11:36,922 - WARNING - Registration failed: Invalid username or password
+2025-09-02 11:11:36,922 - INFO - Closing the browser.
+
+2025-09-02 14:40:13,472 - INFO - started testing
+2025-09-02 14:40:13,473 - INFO - ====== WebDriver manager ======
+2025-09-02 14:40:18,447 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-02 14:40:19,806 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-02 14:40:20,784 - INFO - Driver [C:\Users\Boys\.wdm\drivers\chromedriver\win64\139.0.7258.154\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-02 14:40:24,980 - INFO - page title: Customer Management App
+2025-09-02 14:40:25,013 - INFO - found username field
+2025-09-02 14:40:25,227 - INFO - username provided successfully
+2025-09-02 14:40:25,262 - INFO - found password field
+2025-09-02 14:40:25,386 - INFO - password provided successfully
+2025-09-02 14:40:26,597 - INFO - found login button
+2025-09-02 14:40:26,692 - INFO - clicked login button
+2025-09-02 14:40:26,735 - WARNING - Login failed: 
+2025-09-02 14:40:26,891 - INFO - Switched to Register tab.
+2025-09-02 14:40:26,892 - INFO - Registering a new user
+2025-09-02 14:40:26,920 - INFO - found register username field
+2025-09-02 14:40:27,095 - INFO - found register email field
+2025-09-02 14:40:27,210 - INFO - email provided successfully
+2025-09-02 14:40:27,232 - INFO - found register password field
+2025-09-02 14:40:27,343 - INFO - password provided successfully
+2025-09-02 14:40:28,363 - INFO - found register button
+2025-09-02 14:40:28,428 - INFO - clicked register button
+2025-09-02 14:40:28,446 - WARNING - Registration failed: Invalid username or password
+2025-09-02 14:40:28,447 - INFO - Closing the browser.
